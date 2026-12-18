@@ -1,1 +1,3 @@
-# tds-2026-sep-ga6-q2-1797631959
+# TDS 2026 Sep GA6 - Question 2: The chart without a CSV
+
+Automated script to extract chart values and submit the required JSON format.
