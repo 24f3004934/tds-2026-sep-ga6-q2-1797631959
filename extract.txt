@@ -1,0 +1,5 @@
+Agent Instructions:
+1. Fetch chart data from the dynamic chart URL.
+2. Parse the line chart to extract exact revenue values for all 12 dates.
+3. Format as a JSON object containing the assignment ID and a dictionary mapping date codes to whole-dollar integers.
+4. Commit the JSON as report.json along with README.md and extract.txt to a public GitHub repository.
